@@ -7,8 +7,11 @@ Visando praticar programação em JS reuniremos aqui vários mini jogos em nosso
 ## O Cassino
 Bem-vindo ao Biroliro Cassino aqui com nossa moeda própria você poderá realizar apostas, concorrer a prêmios e ainda pagar imposto, porque quem não gosta não é mesmo?
 
-## Main Loop do Jogo
+## O Jogador
+O jogador deverá se identificar com um nickname para sua identificação no hall da fama. (No longo prazo talvez possamos ter um login e senha).
 
+## Rotina no Cassino
+A cada aposta realizada no cassino equivalerá um dia passado. A passagem dos dias determinará a alíquota de imposto de renda que deverá incidir sobre os ganhos totais do jogador. Para saber mais veja em imposto de renda.
 
 
 ## Moeda do Jogo
