@@ -1,5 +1,5 @@
 # Aqui começa a parte séria da Wiki.
-## # Bem vindo ao jsj-minigame a.k.a Biroliro Cassino.
+## Bem vindo ao jsj-minigame a.k.a Biroliro Cassino.
 
 Visando praticar programação em JS reuniremos aqui vários mini jogos em nosso cassino para que você possa com seu TK$ enriquecer licitamente e ainda ter o prazer de pagar (ou não) nosso imposto de renda.
 
