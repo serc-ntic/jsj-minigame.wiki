@@ -12,7 +12,7 @@ A moeda do jogo é a Talkeys (TK$). Com ela você poderá realizar apostas e con
 
 ## Jogos
 * ### Mizera Guessing
-Neste jogo minimalista será sorteado um número entre 0 a 20. Você tentará adivinhar o número em 5 tentativas. Para mais detalhes e premiação acesse: <link>.
+Neste jogo minimalista será sorteado um número entre 0 a 20. Você tentará adivinhar o número em 5 tentativas. Para mais detalhes e premiação acesse: https://github.com/serc-ntic/jsj-minigame/wiki/Mizare-Guessing.
 
 * ### 2050 Election
 Porque cassino também é lugar de política! Neste jogo listaremos para você 05 candidatos e você escolherá um dentre eles para financiar com seu TK$, ao final realizaremos um sorteio para ver quem foi o vencedor. Para mais detalhes e premiação acesse: <link>.
