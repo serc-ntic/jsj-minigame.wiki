@@ -3,6 +3,10 @@
 
 Visando praticar programação em JS reuniremos aqui vários mini jogos em nosso cassino para que você possa com seu TK$ enriquecer licitamente e ainda ter o prazer de pagar (ou não) nosso imposto de renda.
 
+**Para os amantes de um fluxograma aqui segue o fluxo do jogo no seu estado final.**
+
+![Imagem do fluxograma do cassino.](https://github.com/serc-ntic/jsj-minigame/blob/master/imgs/jsj-minigame.png)
+
 # E aqui começa a parte divertida!
 ## O Cassino
 Bem-vindo ao Biroliro Cassino aqui com nossa moeda própria você poderá realizar apostas, concorrer a prêmios e ainda pagar imposto, porque quem não gosta não é mesmo?
