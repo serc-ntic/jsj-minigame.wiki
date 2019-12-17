@@ -11,10 +11,10 @@ Bem-vindo ao Biroliro Cassino aqui com nossa moeda própria você poderá realiz
 A moeda do jogo é a Talkeys (TK$). Com ela você poderá realizar apostas e concorrer a vário prêmios (ou não).
 
 ## Jogos
-### Mizera Guessing
+* ### Mizera Guessing
 Neste belíssimo jogo nos sorteamos um número entre 0 e 20 no qual você terá 05 tentativas para acertar. Para mais detalhes acesse: <link>.
 
-### 2050 Election
+* ### 2050 Election
 Porque cassino também é lugar de política! Neste jogo listaremos para você 05 candidatos e você escolherá um dentre eles para financiar com seu TK$, ao final realizaremos um sorteio para ver quem foi o vencedor. Para mais detalhes acesse: <link>.
 
 ## Premiação
