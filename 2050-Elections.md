@@ -29,6 +29,9 @@ Para cada candidato o financiador ganhara entre 10 e 30 porcento do montante fin
 1. Imune aa efeito de perder mobilidade das pernas por jogar várias horas seguidas.
 2. Uma skin personalizada com a foto do seu pai.
 * Inocência
-1. Uma ejaculação precoce.
+1. Seu pai ganha uma ejaculação precoce.
 2. Mil Barbies e Polys.
 3. Uma viagem para Disney.
+
+
+Obs.: estes são nomes fictícios. Qualquer semelhança com nomes, pessoas, animais, objetos animados e inanimados,fatos ou situações da vida real terá sido meramente coincidência.
