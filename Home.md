@@ -8,7 +8,7 @@ Visando praticar programação em JS reuniremos aqui vários mini jogos em nosso
 Bem-vindo ao Biroliro Cassino aqui com nossa moeda própria você poderá realizar apostas, concorrer a prêmios e ainda pagar imposto, porque quem não gosta não é mesmo?
 
 ## Moeda do Jogo
-A moeda do jogo é a Talkeys (TK$). Com ela você poderá realizar apostas e concorrer a vário prêmios (ou não).
+A moeda do jogo é a Talkeys (TK$). Com ela você poderá realizar apostas e concorrer a vários prêmios (ou não).
 
 ## Jogos
 * ### Mizera Guessing
