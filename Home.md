@@ -12,15 +12,18 @@ A moeda do jogo é a Talkeys (TK$). Com ela você poderá realizar apostas e con
 
 ## Jogos
 * ### Mizera Guessing
-Neste belíssimo jogo nos sorteamos um número entre 0 e 20 no qual você terá 05 tentativas para acertar. Para mais detalhes acesse: <link>.
+Neste jogo minimalista será sorteado um número entre 0 a 20. Você tentará adivinhar o número em 5 tentativas. Para mais detalhes e premiação acesse: <link>.
 
 * ### 2050 Election
-Porque cassino também é lugar de política! Neste jogo listaremos para você 05 candidatos e você escolherá um dentre eles para financiar com seu TK$, ao final realizaremos um sorteio para ver quem foi o vencedor. Para mais detalhes acesse: <link>.
+Porque cassino também é lugar de política! Neste jogo listaremos para você 05 candidatos e você escolherá um dentre eles para financiar com seu TK$, ao final realizaremos um sorteio para ver quem foi o vencedor. Para mais detalhes e premiação acesse: <link>.
 
-## Premiação
+## Sorteios
 Nosso cassino não tem lucro suficiente ainda para realizar sorteios.
 
 ## Imposto de Renda
 Uma taxa (meio que aleatória, talvez?) sobre os ganhos que você caro Gadawan (Gado + Padawan) conseguiu obter neste lugar.
+
+## Hall da Fama
+Tente entrar para o hall da fama dos maiores apostadores e ganhadores de nossa bela instituição.
 
 
