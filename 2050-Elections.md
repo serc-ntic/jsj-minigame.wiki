@@ -13,11 +13,11 @@ Neste mini jogo você se sentirá importante. Você será um financiador de camp
 5. Resultado
 
 ### Cálculo do prêmio
-Para cada candidato o financiador ganhara entre 10 e 30 porcento do montante financiado e um prêmio supimpa:
-* Dudu vencedor: até 3 prêmios via sorteio:
+Para cada candidato o financiador ganhará entre 10 e 30 porcento do montante financiado e um prêmio supimpa disponível em cada pacote de cada candidato:
+* Dudu vencedor:
 1. Um saco de laranja lima da Pérsia que continham 10 laranjas mas uma sumiu? Onde estará?
 2. 5% em ações de uma hamburgueria de sua escolha.
-3. Estágio na embaixada de de nosso cassino por 3 meses. "Sabe fritar hambúrguer?"
+3. Estágio na embaixada do nosso cassino por 3 meses. "Gerente do Cassino para você: 'Sabe fritar hambúrguer?'"
 * Carluxo vencedor:
 1. 5 mil frases de impacto em uma rede social.
 2. Uma foto sensual com primo mais querido.
@@ -26,12 +26,13 @@ Para cada candidato o financiador ganhara entre 10 e 30 porcento do montante fin
 2. Uma reforma da casa própria pelo fundo partidário sem seu consentimento.
 3. Você será lembrado.
 * Menino do LOL
-1. Imune aa efeito de perder mobilidade das pernas por jogar várias horas seguidas.
+1. Imune ao efeito de perder mobilidade das pernas por jogar várias horas seguidas.
 2. Uma skin personalizada com a foto do seu pai.
+3. Direito de ficar violento com racionalidade devido ao jogos eletrônicos.
+4. Jogar Tíbia pro resto da vida.
 * Inocência
 1. Seu pai ganha uma ejaculação precoce.
 2. Mil Barbies e Polys.
-3. Uma viagem para Disney.
-
+3. Uma viagem para o parque do Beto Carreiro (viva o Brasil).
 
 Obs.: estes são nomes fictícios. Qualquer semelhança com nomes, pessoas, animais, objetos animados e inanimados,fatos ou situações da vida real terá sido meramente coincidência.
